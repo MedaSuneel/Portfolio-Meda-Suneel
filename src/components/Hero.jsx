@@ -30,7 +30,7 @@ export default function Hero() {
               options={{
                 strings: [
                   "Full-Stack Developer",
-                  "ML Engineer",
+                  "Frontend Developer",,
                 ],
                 autoStart: true,
                 loop: true,
