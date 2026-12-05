@@ -8,7 +8,7 @@ function Navbar() {
   const navLinks = [
     { href: "#about", label: "About" },
     { href: "#projects", label: "Projects" },
-    { href: "#experience", label: "Experience" },
+    { href: "#internships", label: "Internships" },
     { href: "#skills", label: "Skills" },
     { href: "#certifications", label: "Certifications" },
     { href: "#achievements", label: "Achievements" },

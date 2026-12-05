@@ -3,6 +3,13 @@ import { motion } from "framer-motion";
 
 const certifications = [
   {
+  title: "Agentic AI: Learner to Builder",
+  provider: "IBM SkillsBuild",
+  duration: "2024",
+  description: "Explored core concepts of Agentic AI, Prompt Engineering, and Large Language Models.",
+  link: "https://www.linkedin.com/in/meda-suneel-ba4984269/overlay/Certifications/450793578/treasury/?profileId=ACoAAEHRZawBEGS7IqHLm-PGIYPEaYtXK9NbfDA"
+ },
+ {
   title: "Introduction to Modern AI",
   provider: "Cisco Networking Academy",
   duration: "2024",

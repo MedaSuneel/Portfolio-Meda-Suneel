@@ -13,7 +13,7 @@ export default function About() {
       >
         <h2 className="text-3xl font-bold text-indigo-700 mb-4">About Me</h2>
         <p className="text-md md:text-xl md:font-semibold text-black leading-relaxed">
-          I'm a passionate B.Tech Computer Science Engineering student from VVIT (2022–2026) with strong skills in Core Java, SQL, and
+          I'm a passionate B.Tech Computer Science Engineering graduate from VVIT (2022–2026) with strong skills in Core Java, SQL, and
 full-stack web development. Experienced in building real-world applications using React, Tailwind CSS, HTML5, CSS3,
 JavaScript, Firebase, and MySQL, with the ability to design clean UI. Skilled in problem solving, data structures,
 debugging, API integration, and responsive UI development. Adaptable, consistent, and quick to learn new technologies,

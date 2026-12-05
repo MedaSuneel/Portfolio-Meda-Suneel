@@ -14,6 +14,11 @@ const achievements = [
   subtitle: "Earned a Gold Badge on HackerRank for exceptional problem-solving skills and consistent performance in Java challenges."
   },
   {
+  icon: <FaMedal className="text-yellow-500 text-4xl" />,
+  title: "Gold Badge in Python",
+  subtitle: "Earned a Gold Badge on HackerRank for exceptional problem-solving skills and consistent performance in Python challenges."
+  },
+  {
     icon: <FaMedal className="text-gray-500 text-4xl" />, 
     title: "Silver Badge in SQL",
     subtitle: "Earned a Silver Badge on HackerRank for exceptional Querying skills and consistent performance in SQL challenges."
